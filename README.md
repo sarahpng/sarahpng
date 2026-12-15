@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./avatar.png" width="140" alt="Sarah Waseem avatar" />
+  <img src="https://github.com/sarahpng/sarahpng/blob/main/my-notion-face-portrait.png?raw=true" width="140" alt="Sarah Waseem avatar" />
   <h1>Sarah Waseem</h1>
   <p><b>Flutter Developer</b></p>
   <p>
